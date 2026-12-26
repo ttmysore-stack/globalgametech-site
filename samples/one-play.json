@@ -1,0 +1,95 @@
+{
+  "note": "Invented demo play",
+  "sport": "basketball",
+  "frame_rate": 30,
+  "events": [
+    {
+      "clip_time": "0:01.26",
+      "frame": 38,
+      "event": "Pass",
+      "detail": "4 to 11, left wing",
+      "court_x_m": 4.63,
+      "court_y_m": 8.49
+    },
+    {
+      "clip_time": "0:02.50",
+      "frame": 75,
+      "event": "Ball screen",
+      "detail": "42 frees 11 on the left slot",
+      "court_x_m": 2.84,
+      "court_y_m": 6.87
+    },
+    {
+      "clip_time": "0:03.12",
+      "frame": 94,
+      "event": "Drive",
+      "detail": "11 goes right, off the screen",
+      "court_x_m": 4.32,
+      "court_y_m": 7.74
+    },
+    {
+      "clip_time": "0:03.80",
+      "frame": 114,
+      "event": "Paint touch",
+      "detail": "11 gets two feet in the lane",
+      "court_x_m": 6.76,
+      "court_y_m": 4.68
+    },
+    {
+      "clip_time": "0:03.98",
+      "frame": 119,
+      "event": "Help rotation",
+      "detail": "Defender 10 leaves the corner",
+      "court_x_m": 9.03,
+      "court_y_m": 2.56
+    },
+    {
+      "clip_time": "0:04.30",
+      "frame": 129,
+      "event": "Kick-out pass",
+      "detail": "11 to 8, right corner",
+      "court_x_m": 10.9,
+      "court_y_m": 2.87
+    },
+    {
+      "clip_time": "0:04.72",
+      "frame": 142,
+      "event": "Closeout",
+      "detail": "Defender 10 sprints back to 8",
+      "court_x_m": 12.26,
+      "court_y_m": 2.25
+    },
+    {
+      "clip_time": "0:05.13",
+      "frame": 154,
+      "event": "Extra pass",
+      "detail": "8 to 4, one more for a better look",
+      "court_x_m": 13.88,
+      "court_y_m": 4.27
+    },
+    {
+      "clip_time": "0:06.00",
+      "frame": 180,
+      "event": "Contested",
+      "detail": "Defender 3 gets a hand up",
+      "court_x_m": 12.75,
+      "court_y_m": 5.85
+    },
+    {
+      "clip_time": "0:06.14",
+      "frame": 184,
+      "event": "Three-point shot",
+      "detail": "4 from the right wing",
+      "court_x_m": 13.64,
+      "court_y_m": 6.37
+    },
+    {
+      "clip_time": "0:07.24",
+      "frame": 217,
+      "event": "Made three",
+      "detail": "3 points, assist to 8",
+      "court_x_m": 7.62,
+      "court_y_m": 1.6
+    }
+  ]
+}
