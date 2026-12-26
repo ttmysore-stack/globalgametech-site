@@ -1,6 +1,6 @@
 # Global Game Tech
 
-> Professional sports video tagging, analytics and AI data annotation services for sports analytics companies and coaching teams. Based in Mysuru, Karnataka, India. 13+ years of expertise.
+> Sports analytics services company. Global Game Tech provides outsourced sports video tagging, analytics and human in the loop AI data annotation to sports analytics platforms, sports analytics companies and coaching teams. It is a service provider, not a software platform: its analysts work inside the client's own platform. Based in Mysuru, Karnataka, India. 13+ years of expertise.
 
 ## Key facts
 
@@ -19,8 +19,9 @@
 
 ## Services
 
-- [Professional video tagging](https://globalgametech.com/services.html#video-tagging): Event-level tagging and play-by-play logs, built on a taxonomy for your sport. We watch the footage and record each event as it happens: what it was, who did it, where on the field and on which frame. Use our template or your own custom taxonomy.
-- [Full analytics and reports](https://globalgametech.com/services.html#analytics): Player metrics, team stats and situational analysis, delivered as datasets that are ready for your dashboards.
+- [Sports analytics outsourcing](https://globalgametech.com/sports-analytics-outsourcing.html): You run the sports analytics platform. We are the team behind it: trained sports analysts who tag the video, build the analytics and label the data your platform depends on, working inside your own system.
+- [Professional sports video tagging](https://globalgametech.com/services.html#video-tagging): Event-level tagging and play-by-play logs, built on a taxonomy for your sport. We watch the footage and record each event as it happens: what it was, who did it, where on the field and on which frame. Use our template or your own custom taxonomy.
+- [Sports analytics and reports](https://globalgametech.com/services.html#analytics): Our sports analytics service covers player metrics, team stats and situational analysis, delivered as datasets that are ready for your dashboards.
 - [Tactical analysis](https://globalgametech.com/services.html#tactical-analysis): Formation and pattern analysis, opponent scouting, and breakdowns of transitions and set plays, so coaches can see what an opponent does and when.
 - [Highlights creation](https://globalgametech.com/services.html#highlights): Curated highlight reels for players and teams, clips ready for social media, and recruitment packages.
 - [Human in the loop sports data annotation and labeling](https://globalgametech.com/sports-data-annotation.html): Human-in-the-loop annotation for sports AI. You provide the tool, and we provide the trained people who work in it. Our analysts know the game, so they can tell a screen from a foul and a set from an attack, and label it the same way every time.
@@ -44,6 +45,10 @@
 - [How to outsource sports video tagging](https://globalgametech.com/how-to-outsource-sports-video-tagging.html): To outsource sports video tagging well, prepare a clear tag list, send the same short clip to each provider, compare the results against your own, and agree on quality checks, turnaround and confidentiality before the first full match.
 
 ## Questions
+
+### What sports analytics services do you provide?
+
+We provide sports video tagging, player and team analytics, tactical analysis, highlights, AI data annotation and dashboard-ready datasets. Sports analytics platforms, analytics companies and coaching teams outsource this work to us, as one service or the whole chain.
 
 ### Which sports do you tag?
 
@@ -104,3 +109,27 @@ Every project is priced to fit. The cost depends on how complex the work is, how
 ### Where is Global Game Tech based?
 
 Global Game Tech is based in Mysuru, Karnataka, India, and works with sports analytics companies and coaching teams worldwide.
+
+### What is sports analytics outsourcing?
+
+Sports analytics outsourcing means giving the hands-on work of sports analytics, such as video tagging, statistics, reports and data labeling, to an outside team of trained analysts, so that your own staff can work on the product and the customers.
+
+### Why do sports analytics platforms outsource?
+
+The amount of footage rises and falls with the season, and hiring and training analysts takes time. An outsourced team is already trained, grows when matches pile up and shrinks when they stop.
+
+### Is Global Game Tech a sports analytics platform?
+
+No. We are a sports analytics service company. We do not sell software. We provide the trained people and the finished data, and we work inside the platform you already have.
+
+### Can your analysts work inside our sports analytics platform?
+
+Yes. Our analysts work in client software and portals every day. We train them on your platform, your tag list and your process before they start.
+
+### Which sports analytics services can we outsource?
+
+Video tagging, play-by-play logs, player and team analytics, tactical analysis, highlights, AI data annotation and dashboard-ready datasets. You can outsource one of them or all of them.
+
+### Have you worked with sports analytics platforms before?
+
+Yes. We have provided outsourced services to multiple sports analytics platforms in the US, with teams of up to 250 people. We work under NDA, so we do not name them.
