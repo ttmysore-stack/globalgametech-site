@@ -9,7 +9,8 @@
 - 24 hr average turnaround
 - 7 sports covered
 - 10 to 100+ analysts, as you need them
-- 98%+ tagging accuracy
+- Every match goes through quality control before delivery
+- Free sample: up to 10 minutes of footage
 - 12 to 24 hour turnaround for most matches
 - Provides outsourced services to multiple sports analytics platforms in the US
 - Analysts work in the client's own software or portal
@@ -56,7 +57,7 @@ We support basketball, volleyball, lacrosse, ice hockey, soccer (football), Amer
 
 ### Can we outsource our sports video tagging to you?
 
-Yes. Sports video tagging outsourcing is our main work. You send footage or give us access to your software, and our trained analysts tag it, check it and return the data, with 98%+ accuracy and a 12 to 24 hour turnaround for most matches.
+Yes. Sports video tagging outsourcing is our main work. You send footage or give us access to your software, and our trained analysts tag it, check it and return the data, within 12 to 24 hours for most matches.
 
 ### Do you work with companies in the US?
 
@@ -66,9 +67,9 @@ Yes. We have provided outsourced tagging and analytics to multiple sports analyt
 
 Most matches are delivered within 12 to 24 hours, depending on the sport and match length. Rush delivery is available for urgent requests.
 
-### How accurate is your tagging?
+### How do you check the quality of your tagging?
 
-We maintain 98%+ accuracy through a multi-tier quality control process. Every match is reviewed by a senior analyst before delivery.
+We confirm every tag definition with you before we start, and each match goes through quality control and approval before delivery. The best way to judge is on your own footage: we tag up to 10 minutes free, so you can check the data yourself.
 
 ### Do you work with sports analytics companies?
 
